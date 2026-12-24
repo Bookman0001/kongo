@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "4.0.142",
-    "@hono/node-server": "2.1.11",
+    "@hono/node-server": "2.1.13",
     "ai": "7.0.183",
     "hono": "4.13.26",
     "zod": "4.6.7"
